@@ -1,4 +1,0 @@
-# Bytegenaue Ablage: keine automatische LF/CRLF-Umwandlung.
-# So bleiben die SHA-256-Manifeste (skills und vorgaben/manifest.json, inline_charts/DeepSeek/MANIFEST.sha256)
-# auf Windows, Linux und macOS unabhängig von core.autocrlf gültig.
-* -text

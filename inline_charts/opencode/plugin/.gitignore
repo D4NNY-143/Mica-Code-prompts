@@ -1,8 +1,0 @@
-# Build output
-node_modules/
-dist/
-.harness/
-.selfcheck/
-
-# Local scratch
-*.log
