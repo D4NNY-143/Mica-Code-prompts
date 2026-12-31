@@ -1,6 +1,6 @@
 # Import in ein Harness
 
-Dieses Dokument richtet sich an Menschen und KI-Agenten, die den Auftrag bekommen, dieses Repository in ein Harness zu importieren (z. B. „Importiere die Skills, Vorgaben und Systemprompts aus diesem Repo in OpenCode / DeepSeek Harness / Cline“).
+Dieses Dokument richtet sich an Menschen und KI-Agenten, die den Auftrag bekommen, dieses Repository in ein Harness zu importieren (z. B. „Importiere die Skills, Vorgaben und Systemprompts aus diesem Repo in OpenCode / DeepSeek Harness / Cline“). Alle Dateien des Repositories sind eigenständig und frei von hostspezifischen Namen, Quellangaben und persönlichen Pfaden; der Import arbeitet ausschließlich mit den lokalen Dateien.
 
 ## 1. Schnellweg (Node.js ≥ 18)
 
@@ -47,6 +47,8 @@ node import/import.mjs --harness <opencode|deepseek|cline|generic>
 | `inline-charts` (optional) | Skill `inline_charts/opencode/skills/inline-charts/` und Anweisung `inline_charts/opencode/instructions/inline-charts.md` |
 
 Nicht automatisch importiert: `Tokenverbrauch/` (nur Dokumentation, kein `SKILL.md`), die Werkzeuge unter `lm-studio cached tokens/` und `lm-studio scaling/` sowie die Plugins unter `inline_charts/`.
+
+Die Paketbeschreibung mit Inhalt und Lesereihenfolge steht in [`skills und vorgaben/README.md`](skills%20und%20vorgaben/README.md).
 
 ## 3. Manueller Import (ohne Node)
 

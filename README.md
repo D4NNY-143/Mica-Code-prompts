@@ -48,7 +48,8 @@ Das **inline-charts-Plugin** wird nicht automatisch installiert; die passende An
 
 ## Hinweise
 
-- Persönliche Pfade wurden durch Platzhalter bzw. dynamische Pfade ersetzt (z. B. `<ABSOLUTER_PFAD_ZU_DIESEM_ORDNER>`, `%~dp0`, `%USERPROFILE%`, `$HOME`). Vor dem Ausführen von Beispielen die Platzhalter an die eigene Umgebung anpassen.
+- Alle Dateien sind eigenständig und bereinigt: keine hostspezifischen Namen, keine Quellangaben und keine persönlichen Pfade in Dateinamen oder Inhalten.
+- Pfade in Anleitungen und Skripten sind relativ, dynamisch (`%~dp0`, `$HOME`, `%USERPROFILE%`) oder Platzhalter (z. B. `<ABSOLUTER_PFAD_ZU_DIESEM_ORDNER>`). Vor dem Ausführen von Beispielen die Platzhalter an die eigene Umgebung anpassen.
 - Es befinden sich keine Zugangsdaten oder API-Schlüssel in diesem Repository.
 - Die SHA-256-Manifeste (`skills und vorgaben/manifest.json`, `inline_charts/DeepSeek/MANIFEST.sha256`) sind abgeglichen; `.gitattributes` verhindert Zeilenenden-Umwandlung, damit die Hashes auf allen Systemen gültig bleiben.
 - Die Lizenzbedingungen sind je Unterordner unterschiedlich. Teile von `rust-gpui-hybrid-decorations/` (Dateien mit SPDX-Kopf unter `references/compositor/` und `references/tests/`) stehen unter GPL-3.0-or-later, siehe dortige `LICENSE`. Für die übrigen Dateien ist keine Lizenz angegeben.
