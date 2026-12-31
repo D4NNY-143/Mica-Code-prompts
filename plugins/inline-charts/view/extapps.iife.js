@@ -81,7 +81,7 @@ for compatibility with Zod schema generation. Both are functionally equivalent f
 Useful when views need stable, dedicated origins for OAuth callbacks, CORS policies, or API key allowlists.
 
 **Host-dependent:** The format and validation rules for this field are determined by each host. Servers MUST consult host-specific documentation for the expected domain format. Common patterns include:
-- Hash-based subdomains (e.g., \`{hash}.claudemcpcontent.com\`)
+- Hash-based subdomains (e.g., \`{hash}.mcpcontent.com\`)
 - URL-derived subdomains (e.g., \`www-example-com.oaiusercontent.com\`)
 
 If omitted, host uses default sandbox origin (typically per-conversation).`),prefersBorder:R().optional().describe(`Visual boundary preference - true if view prefers a visible border.

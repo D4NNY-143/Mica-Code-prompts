@@ -4,7 +4,7 @@
   "algorithm": "SHA-256",
   "manifest_self_excluded": true,
   "file_count": 315,
-  "total_bytes": 11081459,
+  "total_bytes": 11081453,
   "files": [
     {
       "path": "AGENTS.md",
